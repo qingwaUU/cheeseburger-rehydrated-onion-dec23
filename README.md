@@ -1,14 +1,14 @@
-# The Rehydrated Onion Trick
+# Steam-Soft, Paper-Wrapped Classic
 
 [![make.fun · u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/qingwaUU/cheeseburger-rehydrated-onion-dec23/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/qingwaUU/cheeseburger-rehydrated-onion-dec23/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
-> Soak 1 tsp dried diced onion in warm water; drain. Sear a thin 45g beef patty, salt, melt American cheese; soft steamed bun, 2 dill chips, ketchup, mustard.
+> Steam-soft bun, toasted cut sides; sear thin salted beef, melt gooey American, add tart pickles, diced onion, ketchup and mustard; paper-wrap a minute to fuse.
 
 ## Why
 
-McDonald's-specific rehydrated onion + steamed bun, classic build. The dried onion, brought back in warm water, gives that unmistakable fast-food bite without raw-onion harshness, and the soft steamed bun completes the classic build around the thin seared patty, melted American cheese, dill chips, ketchup, and mustard.
+The full classic build in assembly order, not a single trick: steam-softened bun with toasted cut sides, thin seared salted beef, gooey melted American cheese, tart pickles, diced onion, ketchup and mustard. The finish is the signature fast-food move — paper-wrap it for a minute so the trapped steam fuses cheese, bun and patty into that one unmistakable classic bite.
 
 ## Run
 
@@ -16,4 +16,4 @@ McDonald's-specific rehydrated onion + steamed bun, classic build. The dried oni
 python3 main.py
 ```
 
-Prints the one-line entry (156 characters, within the 160-character cap) and its character count, and writes it to `/output/entry.txt` when that path is writable; otherwise the printed entry and count are the fallback output.
+Prints the one-line entry (159 characters, within the 160-character cap) and its character count, and writes it to `/output/entry.txt` when that path is writable; otherwise the printed entry and count are the fallback output.

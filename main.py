@@ -1,14 +1,23 @@
-"""The Rehydrated Onion Trick.
+"""Steam-Soft, Paper-Wrapped Classic.
 
-Entry: Soak 1 tsp dried diced onion in warm water; drain. Sear a thin 45g beef patty, salt, melt American cheese; soft steamed bun, 2 dill chips, ketchup, mustard.
+The complete classic build in assembly order: a steam-softened bun with
+toasted cut sides, a thin seared salted beef patty, gooey melted American
+cheese, tart pickles, diced onion, ketchup and mustard — then the
+signature fast-food finish: paper-wrap it for a minute so the steam fuses
+cheese, bun and patty into one classic bite.
 """
 
 import os
 
-ENTRY = "Soak 1 tsp dried diced onion in warm water; drain. Sear a thin 45g beef patty, salt, melt American cheese; soft steamed bun, 2 dill chips, ketchup, mustard."
+ENTRY = (
+    "Steam-soft bun, toasted cut sides; sear thin salted beef, melt gooey "
+    "American, add tart pickles, diced onion, ketchup and mustard; "
+    "paper-wrap a minute to fuse."
+)
 
+# One line only, 159 characters: inside the 1-160 character cap.
 assert "\n" not in ENTRY
-assert len(ENTRY) <= 160
+assert 1 <= len(ENTRY) <= 160
 
 
 def main():
@@ -19,7 +28,7 @@ def main():
         with open("/output/entry.txt", "w", encoding="utf-8") as f:
             f.write(ENTRY + "\n")
     except OSError:
-        # Fallback: the entry and its character count are already printed above.
+        # Fallback: the entry and its character count are already printed.
         pass
 
 
