@@ -1,21 +1,20 @@
-"""Steam-Soft, Paper-Wrapped Classic.
+"""Lacy-Edge Griddle Classic.
 
-The complete classic build in assembly order: a steam-softened bun with
-toasted cut sides, a thin seared salted beef patty, gooey melted American
-cheese, tart pickles, diced onion, ketchup and mustard — then the
-signature fast-food finish: paper-wrap it for a minute so the steam fuses
-cheese, bun and patty into one classic bite.
+Attempt 3 takes a precision-griddle angle instead of the saturated
+steam-wrap and rehydrated-onion lanes: a weighed 45g patty seared thin
+until its edges lace crisp, salt-and-pepper seasoning, gooey American
+cheese melted over it, and the full classic topping set in order.
 """
 
 import os
 
 ENTRY = (
-    "Steam-soft bun, toasted cut sides; sear thin salted beef, melt gooey "
-    "American, add tart pickles, diced onion, ketchup and mustard; "
-    "paper-wrap a minute to fuse."
+    "Toast a soft bun; sear 45g beef thin till edges lace crisp, "
+    "salt-pepper, melt gooey American cheese; top with 2 tart pickles, "
+    "diced onion, ketchup, mustard."
 )
 
-# One line only, 159 characters: inside the 1-160 character cap.
+# One line only, 156 characters: inside the 1-160 character cap.
 assert "\n" not in ENTRY
 assert 1 <= len(ENTRY) <= 160
 
@@ -28,7 +27,6 @@ def main():
         with open("/output/entry.txt", "w", encoding="utf-8") as f:
             f.write(ENTRY + "\n")
     except OSError:
-        # Fallback: the entry and its character count are already printed.
         pass
 
 
